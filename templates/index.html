@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Predictive-Maintenance-IoT</title>    
+</head>
+<body>
+    <div class="container">
+        <h2>Predictive-Maintenance-IoT</h2>
+        <form method="POST" action="/predict">
+            {% for feature in features %}
+                <label>{{ feature }}</label>
+                <input type="text" name="{{ feature }}" placeholder="Enter {{ feature }}">
+            {% endfor %}
+            <input type="submit" value="Predict">
+        </form>
+        <div class="result">
+            {% if prediction_text %}
+                {{ prediction_text }}
+            {% endif %}
+        </div>
+    </div>
+</body>
+</html>

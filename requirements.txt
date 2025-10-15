@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+Scikit-learn
+catboost
+xgboost
+seaborn
+tabulate
+flask
+
+
+-e .
