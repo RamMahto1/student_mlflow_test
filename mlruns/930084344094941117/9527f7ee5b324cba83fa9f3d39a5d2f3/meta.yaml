@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/mflow_project/stundent_mlflow/notebook/mlruns/930084344094941117/9527f7ee5b324cba83fa9f3d39a5d2f3/artifacts
+end_time: 1760562340848
+entry_point_name: ''
+experiment_id: '930084344094941117'
+lifecycle_stage: active
+run_id: 9527f7ee5b324cba83fa9f3d39a5d2f3
+run_name: sneaky-cat-792
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760562320198
+status: 3
+tags: []
+user_id: ThinkPad-T570Worksta

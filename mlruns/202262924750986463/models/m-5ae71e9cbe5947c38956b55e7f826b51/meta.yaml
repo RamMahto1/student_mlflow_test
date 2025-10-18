@@ -1,0 +1,10 @@
+artifact_location: file:///D:/mflow_project/stundent_mlflow/notebook/mlruns/202262924750986463/models/m-5ae71e9cbe5947c38956b55e7f826b51/artifacts
+creation_timestamp: 1760562340923
+experiment_id: '202262924750986463'
+last_updated_timestamp: 1760562350388
+model_id: m-5ae71e9cbe5947c38956b55e7f826b51
+model_type: null
+name: stunent_model
+source_run_id: null
+status: 2
+status_message: null

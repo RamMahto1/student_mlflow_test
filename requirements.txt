@@ -7,6 +7,6 @@ xgboost
 seaborn
 tabulate
 flask
+mlflow
 
-
--e .
+#-e .
